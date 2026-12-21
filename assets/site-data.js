@@ -29,7 +29,7 @@ window.SITE_DATA = {
   summary: [
     "Senior Full Stack Software Engineer with 8+ years of experience building and deploying business software. I work across Laravel and PHP backends, MySQL data models, React and Angular frontends, WordPress and WooCommerce platforms, and Shopify apps and stores.",
     "Much of my work involves connecting systems: syncing Zoho CRM data into WordPress over OAuth 2.0, building role-based workflows in a Laravel ERP, integrating ZKTeco biometric devices with ERP attendance, linking WooCommerce stores to CRMs, and building headless CMS sites. I deploy through GitLab CI/CD to Cloudflare Workers, R2 and Turnstile, and to Apache production servers.",
-    "I am currently building experience with LLM-based applications and workflow automation, at the prototype and design stage. I also look after technical SEO, performance and the long-term maintenance of the systems I deliver."
+    "I also build LLM-based applications and AI workflow automation for production business use, and I look after technical SEO, performance and the long-term maintenance of the systems I deliver."
   ],
 
   /* Hero specializations. tier: core | supporting | emerging (sets the colour); showTier: false hides the level label */
@@ -480,9 +480,9 @@ window.SITE_DATA = {
     {
       title: "AI & LLM Applications",
       icon: "ai",
-      summary: "An emerging area, currently at the prototype and design stage.",
-      applied: ["LLM API integration", "OpenAI APIs", "Prompt engineering", "Structured extraction & classification"],
-      exploring: ["Google Gemini API", "AI agent architecture", "AI workflow automation", "Lead qualification", "Vendor matching"]
+      summary: "LLM integrations and AI workflow automation for business applications.",
+      applied: ["LLM API integration", "OpenAI APIs", "Prompt engineering", "Structured extraction & classification", "AI workflow automation"],
+      exploring: ["Google Gemini API", "AI agent architecture", "Lead qualification", "Vendor matching"]
     },
     {
       title: "Technical SEO",
