@@ -15,8 +15,8 @@ window.SITE_DATA = {
   profile: {
     name: "Talha Khalid",
     initials: "TK",
-    title: "Principal Full-Stack Software Engineer | WordPress & Cloud Infrastructure | CRM Integrations | DevOps & AI Automation",
-    location: "Lahore, Pakistan · Remote · On-site",
+    title: "Principal Full-Stack Software Engineer",
+    location: "Lahore, Pakistan · Open to remote / on-site",
     email: "amtalhasheikh@gmail.com",
     linkedin: "https://www.linkedin.com/in/talha-shykh/",
     linkedinLabel: "talha-shykh",
@@ -27,17 +27,17 @@ window.SITE_DATA = {
 
   /* Professional summary — rendered in full in the Profile section. */
   summary: [
-    "Principal Full-Stack Software Engineer with 8+ years of experience building and deploying business software. I work across Laravel and PHP backends, MySQL data models, React and Angular frontends, WordPress and WooCommerce platforms, and Shopify apps and stores.",
-    "Much of my work involves connecting systems: syncing Zoho CRM data into WordPress over OAuth 2.0, building role-based workflows in a Laravel ERP, integrating ZKTeco biometric devices with ERP attendance, linking WooCommerce stores to CRMs, and building headless CMS sites. I deploy through GitLab CI/CD to Cloudflare Workers, R2 and Turnstile, and to Apache production servers.",
-    "I also build LLM-based applications and AI workflow automation for production business use, and I look after technical SEO, performance and the long-term maintenance of the systems I deliver."
+    "Principal Full-Stack Software Engineer with 8+ years of experience designing, developing and deploying enterprise web applications, business systems and integrations. Strong expertise in PHP, Laravel, React.js, Angular, WordPress, Shopify and relational database design.",
+    "Experienced in ERP development, CRM integrations, API architecture, cloud infrastructure and CI/CD automation. Recent work includes a production Zoho CRM to WordPress synchronization plugin, role-based workflows and ZKTeco biometric attendance in a Laravel ERP, WooCommerce-to-CRM integrations, and Cloudflare Workers deployments through GitLab CI/CD.",
+    "Hands-on experience integrating AI and LLM capabilities into business workflows, alongside technical SEO, web performance and long-term maintenance of production systems."
   ],
 
   /* Hero specializations. tier: core | supporting | emerging (sets the colour); showTier: false hides the level label */
   specializations: [
     { title: "Laravel & PHP", tier: "core", icon: "code" },
     { title: "ERP & CRM Integrations", tier: "core", icon: "nodes" },
-    { title: "WordPress & E\u2011commerce Shopify", tier: "core", icon: "commerce" },
-    { title: "Cloud Infrastructure & CI/CD", tier: "supporting", icon: "cloud", showTier: false },
+    { title: "WordPress, WooCommerce & Shopify", tier: "core", icon: "commerce" },
+    { title: "Cloud Infrastructure & DevOps", tier: "supporting", icon: "cloud", showTier: false },
     { title: "AI & Intelligent Automation", tier: "emerging", icon: "ai", showTier: false }
   ],
 
@@ -113,21 +113,6 @@ window.SITE_DATA = {
       mailtoSubject: "AI automation inquiry"
     },
     {
-      id: "shopify-dev",
-      featured: false,
-      name: "Shopify App & Store Development",
-      problem: "Merchants need their Shopify store connected to their suppliers and the business systems they already use.",
-      deliverables: [
-        "Custom Shopify app development (React.js, Shopify APIs, GraphQL & webhooks)",
-        "Product import, catalog and pricing automation",
-        "Shopify integrations with ERP and CRM systems through APIs and webhooks",
-        "Store setup and theme customization"
-      ],
-      tech: ["Shopify Custom Apps", "React.js", "GraphQL", "Webhooks"],
-      cta: "Discuss a Shopify Project",
-      mailtoSubject: "Shopify app / store development inquiry"
-    },
-    {
       id: "seo-audit",
       featured: false,
       name: "Technical SEO, Performance & Website Auditing",
@@ -158,8 +143,8 @@ window.SITE_DATA = {
       category: "Cloud infrastructure · DevOps",
       status: "ongoing",
       statusLabel: "Active · staging & production",
-      summary: "Production deployment setup for a React and TanStack application. It runs on Cloudflare Workers, keeps media in R2 object storage, and is built, tested and deployed from GitLab.",
-      architecture: "The React and TypeScript (TanStack) application is built with Bun and deployed to Cloudflare Workers through the Nitro Cloudflare module. R2 stores media, which is served from a custom media domain. Turnstile protects the forms from bots, and Resend sends transactional email. GitLab CI/CD builds, checks and deploys to separate staging and production Workers using Wrangler.",
+      summary: "Production deployment setup for a React.js and TanStack application. It runs on Cloudflare Workers, keeps media in R2 object storage, and is built, tested and deployed from GitLab.",
+      architecture: "The React.js and TypeScript (TanStack) application is built with Bun and deployed to Cloudflare Workers through the Nitro Cloudflare module. R2 stores media, which is served from a custom media domain. Turnstile protects the forms from bots, and Resend sends transactional email. GitLab CI/CD builds, checks and deploys to separate staging and production Workers using Wrangler.",
       implementation: [
         "Migrated the application from its previous development platform to Cloudflare Workers, including pages, blog posts and case studies that originally lived in WordPress",
         "Configured Cloudflare R2 object storage and public media delivery on a custom media domain",
@@ -171,7 +156,7 @@ window.SITE_DATA = {
       ],
       challenges: "Every deploy was failing in CI because the runners could not authenticate Wrangler or locate its executable. Media also had to stay out of the repository while still resolving correctly in server-rendered pages, which I handled with R2 and a media base URL set at build time.",
       outcome: "Staging and production deployments run from GitLab CI/CD. Development is ongoing.",
-      stack: ["React", "TypeScript", "TanStack", "Cloudflare Workers", "Cloudflare R2", "Turnstile", "GitLab CI/CD", "Bun", "Wrangler", "Playwright"]
+      stack: ["React.js", "TypeScript", "TanStack", "Cloudflare Workers", "Cloudflare R2", "Turnstile", "GitLab CI/CD", "Bun", "Wrangler", "Playwright"]
     },
     {
       id: "zoho-sync",
@@ -327,16 +312,16 @@ window.SITE_DATA = {
       status: "completed",
       statusLabel: "Delivered",
       summary: "Headless setup with Contentful content models, preview environments and ISR / SSG rendering in Next.js, so editors could publish on their own while developers shipped components.",
-      stack: ["Next.js", "Contentful", "React", "ISR / SSG", "SEO"]
+      stack: ["Next.js", "Contentful", "React.js", "ISR / SSG", "SEO"]
     },
     {
       id: "react-apis",
       group: "archive",
-      title: "React Integration & API Systems",
+      title: "React.js Integration & API Systems",
       category: "Frontend · APIs",
       status: "completed",
       statusLabel: "Delivered",
-      summary: "Reusable React modules for internal tools with JWT / OAuth authentication flows, pagination, optimistic UI and error-tolerant data layers.",
+      summary: "Reusable React.js modules for internal tools with JWT / OAuth authentication flows, pagination, optimistic UI and error-tolerant data layers.",
       stack: ["React.js", "REST APIs", "JWT", "OAuth", "Tailwind"]
     },
     {
@@ -346,7 +331,7 @@ window.SITE_DATA = {
       category: "WordPress · Templates",
       status: "completed",
       statusLabel: "Delivered",
-      summary: "Responsive landing pages and reusable sections for service offerings, including CRM-related marketing pages, with scoped styling and CRM-related inquiry forms.",
+      summary: "Responsive landing pages and reusable sections for service offerings, including CRM-focused marketing pages with scoped styling and inquiry forms.",
       stack: ["WordPress", "Elementor", "PHP", "Responsive CSS", "Forms"]
     }
   ],
@@ -357,28 +342,27 @@ window.SITE_DATA = {
       dates: "Oct 2021 – Present",
       location: "Lahore, Pakistan",
       roles: [{ title: "Principal Software Engineer", dates: "Oct 2021 – Present" }],
-      description: "Full-stack work on enterprise WordPress, custom plugins, CRM integrations, cloud infrastructure and deployment automation, from investigation and design through to production release.",
+      description: "Technical leadership and hands-on full-stack delivery across enterprise WordPress, CRM integrations, Laravel and React.js applications, cloud infrastructure and deployment automation.",
       highlights: [
-        "As Principal Software Engineer, lead software architecture, engineering strategy and technical decision-making, and mentor other engineers.",
-        "Built and maintain a production plugin that syncs Zoho CRM accounts, notes, deals, attachments and media into WordPress custom post types, metadata and hierarchical State/City taxonomies (one-way, OAuth 2.0). Also built a City/State mapping dashboard for it.",
-        "Migrated a React / TanStack application to Cloudflare Workers with R2 media storage, and stabilized its GitLab CI/CD pipeline (Bun, Wrangler) for staging and production releases, with Playwright and link checks.",
-        "Develop backend services and REST APIs in PHP, Laravel and Slim, and frontends in React, Next.js and TypeScript.",
-        "Diagnose technical SEO issues on enterprise WordPress sites (indexing, canonicals, redirects, sitemaps, structured data) and fix legacy PHP compatibility problems during upgrades, testing on staging first.",
-        "Designing an LLM-based lead intake and vendor matching workflow connected to Zoho CRM (design stage)."
+        "Lead software architecture, technical strategy, engineering decisions and development standards, mentoring engineers and overseeing the delivery of scalable business applications.",
+        "Architected and maintain a production WordPress plugin that syncs Zoho CRM accounts, notes, deals, attachments and photos into a vendor directory (one-way, OAuth 2.0), with hierarchical State/City taxonomy mapping. Also built a City/State mapping dashboard for origin tracking, conflict review and controlled duplicate cleanup.",
+        "Migrated a React.js / TanStack application to Cloudflare Workers with R2 media storage and Turnstile-protected forms, and stabilized its GitLab CI/CD pipeline (Bun, Wrangler) for staging and production releases, gated by Playwright end-to-end tests.",
+        "Develop backend services and REST APIs in PHP, Laravel and Slim, and frontends in React.js, Next.js and TypeScript.",
+        "Resolve technical SEO and performance issues on enterprise WordPress sites, and fix legacy PHP compatibility problems during version upgrades, validating changes on staging first.",
+        "Design LLM-based business workflows, including AI lead intake and vendor matching connected to Zoho CRM."
       ],
-      stack: ["PHP", "Laravel", "WordPress", "Zoho CRM API", "React", "TypeScript", "Cloudflare Workers", "GitLab CI/CD"]
+      stack: ["PHP", "Laravel", "WordPress", "Zoho CRM API", "React.js", "TypeScript", "Cloudflare Workers", "GitLab CI/CD"]
     },
     {
       company: "Dezinic",
       dates: "Apr 2017 – Sep 2021",
       location: "Lahore, Pakistan",
       roles: [{ title: "PHP Web Developer", dates: "Apr 2017 – Sep 2021" }],
-      description: "Built WordPress and PHP websites for international clients, including custom themes and plugins, WooCommerce stores and third-party integrations.",
+      description: "Delivered WordPress and PHP websites for international clients, handling projects from requirements to release on both the frontend and the backend.",
       highlights: [
         "Converted PSD, Figma and Adobe XD designs into responsive, production-ready WordPress themes.",
         "Built custom plugins and WooCommerce customizations using hooks and filters.",
-        "Developed custom APIs and third-party integrations, including Google Maps, and Angular dashboards.",
-        "Handled client projects from requirements to release, on both the frontend and the backend."
+        "Developed custom APIs and third-party integrations, including Google Maps, and Angular dashboards."
       ],
       stack: ["WordPress", "PHP", "WooCommerce", "JavaScript", "jQuery", "MySQL", "Angular"]
     }
@@ -455,8 +439,8 @@ window.SITE_DATA = {
       title: "AI & LLM Applications",
       icon: "ai",
       summary: "LLM integrations and AI workflow automation for business applications.",
-      applied: ["LLM API integration", "OpenAI APIs", "Prompt engineering", "Structured extraction & classification", "AI workflow automation"],
-      exploring: ["Google Gemini API", "AI agent architecture", "Lead qualification", "Vendor matching"]
+      applied: ["LLM API integration", "OpenAI APIs", "Google Gemini API", "Prompt engineering", "Structured extraction & classification", "AI workflow automation"],
+      exploring: ["AI agent architecture", "Lead qualification", "Vendor matching"]
     },
     {
       title: "AI-Assisted Development & Tools",

@@ -1356,6 +1356,13 @@
     .spec-ico svg { width: 1.2rem; height: 1.2rem; }
     .spec-text { display: grid; gap: 0.15rem; min-width: 0; }
     .spec-title { font-family: var(--font-display); font-weight: 600; font-size: 0.9rem; line-height: 1.25; color: var(--text); }
+    @media (max-width: 420px) {
+      .spec { gap: 0.5rem; padding: 0.55rem 0.6rem; }
+      .spec-ico { width: 1.9rem; height: 1.9rem; }
+      .spec-ico svg { width: 1rem; height: 1rem; }
+      .spec-title { font-size: 0.82rem; }
+      .spec-text { overflow-wrap: anywhere; }
+    }
     .spec-tier {
       display: inline-flex; align-items: center; gap: 0.4rem;
       font-size: 0.74rem; line-height: 1.2; color: var(--text-muted);
