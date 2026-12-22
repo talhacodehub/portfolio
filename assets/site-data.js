@@ -15,7 +15,7 @@ window.SITE_DATA = {
   profile: {
     name: "Talha Khalid",
     initials: "TK",
-    title: "Senior Full Stack Software Engineer | WordPress & Cloud Infrastructure | CRM Integrations | DevOps & AI Automation",
+    title: "Principal Full-Stack Software Engineer | WordPress & Cloud Infrastructure | CRM Integrations | DevOps & AI Automation",
     location: "Lahore, Pakistan · Remote · On-site",
     email: "amtalhasheikh@gmail.com",
     linkedin: "https://www.linkedin.com/in/talha-shykh/",
@@ -27,7 +27,7 @@ window.SITE_DATA = {
 
   /* Professional summary — rendered in full in the Profile section. */
   summary: [
-    "Senior Full Stack Software Engineer with 8+ years of experience building and deploying business software. I work across Laravel and PHP backends, MySQL data models, React and Angular frontends, WordPress and WooCommerce platforms, and Shopify apps and stores.",
+    "Principal Full-Stack Software Engineer with 8+ years of experience building and deploying business software. I work across Laravel and PHP backends, MySQL data models, React and Angular frontends, WordPress and WooCommerce platforms, and Shopify apps and stores.",
     "Much of my work involves connecting systems: syncing Zoho CRM data into WordPress over OAuth 2.0, building role-based workflows in a Laravel ERP, integrating ZKTeco biometric devices with ERP attendance, linking WooCommerce stores to CRMs, and building headless CMS sites. I deploy through GitLab CI/CD to Cloudflare Workers, R2 and Turnstile, and to Apache production servers.",
     "I also build LLM-based applications and AI workflow automation for production business use, and I look after technical SEO, performance and the long-term maintenance of the systems I deliver."
   ],
@@ -213,7 +213,7 @@ window.SITE_DATA = {
         "Integrated: ZKTeco F22 biometric attendance with ERP employee profiles (see the next project)",
         "Delivered: regression and feature testing, database integrity checks and production deployment on Apache / Hostinger"
       ],
-      architecture: "A modular Laravel 11 application on PHP 8.2+ and MySQL. All business modules share one permission layer, so access to stock, financial and ledger data is enforced in one place rather than screen by screen.",
+      architecture: "A modular Laravel application on PHP 8.2+ and MySQL. All business modules share one permission layer, so access to stock, financial and ledger data is enforced in one place rather than screen by screen.",
       implementation: [
         "Protected sensitive inventory and financial information behind role- and business-specific authorization rules",
         "Maintained database relationships and data integrity across connected modules",
@@ -221,7 +221,7 @@ window.SITE_DATA = {
       ],
       challenges: "Adding business-specific permission rules to a live ERP without disrupting existing workflows or exposing financial and stock data to the wrong roles.",
       outcome: "In production as internal company software, with ongoing enhancement and maintenance.",
-      stack: ["PHP 8.2+", "Laravel 11", "MySQL", "JavaScript", "HTML5", "CSS3", "Git", "GitHub", "Apache", "Hostinger"]
+      stack: ["PHP 8.2+", "Laravel", "MySQL", "JavaScript", "HTML5", "CSS3", "Git", "GitHub", "Apache", "Hostinger"]
     },
     {
       id: "zkteco",
@@ -379,14 +379,11 @@ window.SITE_DATA = {
       company: "Rolustech",
       dates: "Oct 2021 – Present",
       location: "Lahore, Pakistan",
-      roles: [
-        { title: "Principal Software Engineer", dates: "Jul 2024 – Present" },
-        { title: "Senior Software Engineer", dates: "Jan 2023 – Sep 2024" },
-        { title: "Software Engineer", dates: "Oct 2021 – Jan 2023" }
-      ],
+      roles: [{ title: "Principal Software Engineer", dates: "Oct 2021 – Present" }],
       description: "Full-stack work on enterprise WordPress, custom plugins, CRM integrations, cloud infrastructure and deployment automation, from investigation and design through to production release.",
       highlights: [
-        "Built and maintain a production plugin that syncs Zoho CRM accounts, notes, deals, attachments and media into WordPress custom post types, metadata and hierarchical State/City taxonomies (one-way, OAuth 2.0). Also built a City/State mapping dashboard for it, which is not yet deployed.",
+        "As Principal Software Engineer, lead software architecture, engineering strategy and technical decision-making, and mentor other engineers.",
+        "Built and maintain a production plugin that syncs Zoho CRM accounts, notes, deals, attachments and media into WordPress custom post types, metadata and hierarchical State/City taxonomies (one-way, OAuth 2.0). Also built a City/State mapping dashboard for it.",
         "Migrated a React / TanStack application to Cloudflare Workers with R2 media storage, and stabilized its GitLab CI/CD pipeline (Bun, Wrangler) for staging and production releases, with Playwright and link checks.",
         "Develop backend services and REST APIs in PHP, Laravel and Slim, and frontends in React, Next.js and TypeScript.",
         "Diagnose technical SEO issues on enterprise WordPress sites (indexing, canonicals, redirects, sitemaps, structured data) and fix legacy PHP compatibility problems during upgrades, testing on staging first.",
@@ -397,7 +394,7 @@ window.SITE_DATA = {
     {
       company: "Dezinic",
       dates: "Apr 2017 – Sep 2021",
-      location: "Lahore, Pakistan · On-site",
+      location: "Lahore, Pakistan",
       roles: [{ title: "PHP Web Developer", dates: "Apr 2017 – Sep 2021" }],
       description: "Built WordPress and PHP websites for international clients, including custom themes and plugins, WooCommerce stores and third-party integrations.",
       highlights: [

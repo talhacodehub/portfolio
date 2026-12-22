@@ -225,7 +225,8 @@
           }
         });
       },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.08 }
+      // threshold 0: tall sections (e.g. projects on a phone) can never be 8% visible at once
+      { rootMargin: "0px 0px -8% 0px", threshold: 0 }
     );
     document.querySelectorAll(".reveal").forEach(function (el) {
       io.observe(el);
