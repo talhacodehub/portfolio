@@ -45,6 +45,21 @@
     if (!header) return;
     header.classList.toggle("scrolled", window.scrollY > 16);
   }
+  /* Back-to-top button: shown once the visitor has scrolled past the hero */
+  var toTop = document.getElementById("toTop");
+  if (toTop) {
+    var toggleTop = function () { toTop.classList.toggle("is-visible", window.scrollY > 600); };
+    window.addEventListener("scroll", toggleTop, { passive: true });
+    toggleTop();
+    toTop.addEventListener("click", function (e) {
+      e.preventDefault();
+      var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: still ? "auto" : "smooth" });
+      // Move keyboard focus back to the start of the page
+      var start = document.getElementById("main");
+      if (start) { start.setAttribute("tabindex", "-1"); start.focus({ preventScroll: true }); }
+    });
+  }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
