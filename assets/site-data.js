@@ -44,7 +44,7 @@ window.SITE_DATA = {
   /* Verified engineering achievements. Keep each claim traceable to a project below. */
   achievements: [
     { value: "8+", label: "Years of professional engineering", detail: "PHP, Laravel, WordPress and JavaScript development since 2017, first at Dezinic and now at Rolustech." },
-    { value: "100+", label: "WordPress projects delivered", detail: "Custom themes, plugins and WooCommerce stores. 31 of the live sites are listed below." },
+    { value: "100+", label: "WordPress projects delivered", detail: "Custom themes, plugins and WooCommerce stores. 40 of the live sites are listed below." },
   ],
 
   services: [
@@ -171,8 +171,7 @@ window.SITE_DATA = {
       ],
       challenges: "Every deploy was failing in CI because the runners could not authenticate Wrangler or locate its executable. Media also had to stay out of the repository while still resolving correctly in server-rendered pages, which I handled with R2 and a media base URL set at build time.",
       outcome: "Staging and production deployments run from GitLab CI/CD. Development is ongoing.",
-      stack: ["React", "TypeScript", "TanStack", "Cloudflare Workers", "Cloudflare R2", "Turnstile", "GitLab CI/CD", "Bun", "Wrangler", "Playwright"],
-      note: "Repository links and credentials are private."
+      stack: ["React", "TypeScript", "TanStack", "Cloudflare Workers", "Cloudflare R2", "Turnstile", "GitLab CI/CD", "Bun", "Wrangler", "Playwright"]
     },
     {
       id: "zoho-sync",
@@ -205,15 +204,16 @@ window.SITE_DATA = {
       category: "ERP · Business process automation",
       status: "production",
       statusLabel: "Production · ongoing",
-      summary: "Ongoing development on an established Laravel ERP used internally by a motorcycle parts business. My work adds role-based workflows, HR and attendance features, and hardware integration to the live system.",
+      summary: "Ongoing development on an established Laravel ERP used internally by a motorcycle parts business. My work adds role-based workflows, HR and attendance features, and ZKTeco biometric attendance integration to the live system.",
       highlightsLabel: "Scope of contribution",
       highlights: [
         "Built: role-based access control and business-specific permissions, sales order approval and rejection workflows, employee and attendance features, and inventory, finance and reporting workflows with exports and automation jobs",
         "Extended and maintained: the existing product, inventory, warehouse, purchasing, sales, customer and ledger, leave, payroll-related and reporting modules",
-        "Integrated: ZKTeco F22 biometric attendance with ERP employee profiles (see the next project)",
+        "Integrated: ZKTeco F22 biometric fingerprint terminals with the ERP using ADMS (HTTPS push), automating attendance processing, employee mapping and payroll integration",
+        "Developed: secure device registration and event-processing APIs with duplicate detection, attendance validation, role-based access control and audit logging",
         "Delivered: regression and feature testing, database integrity checks and production deployment on Apache / Hostinger"
       ],
-      architecture: "A modular Laravel application on PHP 8.2+ and MySQL. All business modules share one permission layer, so access to stock, financial and ledger data is enforced in one place rather than screen by screen.",
+      architecture: "A modular Laravel application on PHP 8.2+ and MySQL. All business modules share one permission layer, so access to stock, financial and ledger data is enforced in one place rather than screen by screen. ZKTeco F22 terminals push attendance events over HTTPS (ADMS) to dedicated Laravel endpoints, which feed the existing attendance and payroll-related workflows.",
       implementation: [
         "Protected sensitive inventory and financial information behind role- and business-specific authorization rules",
         "Maintained database relationships and data integrity across connected modules",
@@ -221,29 +221,7 @@ window.SITE_DATA = {
       ],
       challenges: "Adding business-specific permission rules to a live ERP without disrupting existing workflows or exposing financial and stock data to the wrong roles.",
       outcome: "In production as internal company software, with ongoing enhancement and maintenance.",
-      stack: ["PHP 8.2+", "Laravel", "MySQL", "JavaScript", "HTML5", "CSS3", "Git", "GitHub", "Apache", "Hostinger"]
-    },
-    {
-      id: "zkteco",
-      group: "featured",
-      visual: "biometric",
-      title: "ZKTeco F22 Biometric Attendance & Laravel ERP Integration",
-      category: "Hardware integration · Laravel ERP",
-      status: "production",
-      statusLabel: "Production",
-      summary: "Connects ZKTeco F22 fingerprint terminals to a Laravel ERP over ADMS. The integration authorizes each device, processes its events and records attendance through the ERP's existing workflows.",
-      architecture: "The terminals push events over HTTPS to dedicated Laravel endpoints using ADMS (Automatic Data Master Server). Each raw event is stored, validated and checked for duplicates, matched to an ERP employee and turned into an attendance record. Those records go through the ERP's existing attendance policies, correction requests and payroll-related data rather than a separate attendance app.",
-      implementation: [
-        "Built Laravel ADMS endpoints for device registration, event reception and heartbeat monitoring across multiple terminals, with serial-number authorization that rejects unknown devices",
-        "Implemented event persistence, validation, duplicate prevention and device-specific handling",
-        "Mapped device users to ERP employees with effective-date linking, then automated check-in / check-out, working hours, missing-checkout handling and source tracking",
-        "Synchronized device users and supported moving employees between devices",
-        "Added role-restricted manual corrections and HR / Admin attendance workflows",
-        "Added per-IP rate limiting, endpoint protection and audit logging"
-      ],
-      challenges: "The attendance system already had policies, corrections and payroll dependencies, so every device event needed strict authorization, duplicate checks and employee mapping before it could change existing records.",
-      outcome: "Running in production as part of the ERP's attendance and payroll-related workflows. Device identifiers, employee IDs and infrastructure details are kept private.",
-      stack: ["Laravel", "PHP", "MySQL", "ZKTeco F22", "ADMS", "HTTPS", "RBAC", "Audit logging"]
+      stack: ["PHP 8.2+", "Laravel", "MySQL", "JavaScript", "ZKTeco F22", "ADMS", "HTML5", "CSS3", "Git", "GitHub", "Apache", "Hostinger"]
     },
     {
       id: "shopify",
@@ -270,7 +248,7 @@ window.SITE_DATA = {
         "Deployment, monitoring and maintenance of the app backend"
       ],
       challenges: "Keeping product, inventory and order data consistent across Shopify and external systems that each have their own data model and timing.",
-      outcome: "Offered as a service, based on hands-on Shopify app and store development. Client work is not listed here.",
+      outcome: "Offered as a service, based on hands-on Shopify app and store development.",
       stack: ["Shopify Custom Apps", "React.js", "Shopify APIs", "GraphQL", "Webhooks", "PHP", "Laravel", "Shopify Store Development"]
     },
     {
@@ -292,8 +270,7 @@ window.SITE_DATA = {
       ],
       challenges: "Enforcing one IMEI per order across the store and the CRM at checkout, using the legacy v4_1 API without an SDK. Session handling and queries had to be written by hand.",
       outcome: "Delivered to production for both clients. The integrations validate data and create CRM records; they do not sync WooCommerce orders in full.",
-      stack: ["WooCommerce", "WordPress", "PHP", "SuiteCRM / SugarCRM v4_1 REST", "WooCommerce Hooks", "Custom Endpoints", "cURL"],
-      note: "Client names are withheld."
+      stack: ["WooCommerce", "WordPress", "PHP", "SuiteCRM / SugarCRM v4_1 REST", "WooCommerce Hooks", "Custom Endpoints", "cURL"]
     },
 
     /* ---- AI solution design & R&D ---- */
@@ -471,7 +448,7 @@ window.SITE_DATA = {
       title: "Testing, Security & Quality",
       icon: "testing",
       summary: "Testing and security review as part of everyday engineering.",
-      core: ["Regression testing", "Performance optimization"],
+      core: ["Regression testing"],
       applied: ["Unit & feature testing", "API testing", "Playwright end-to-end", "Permission auditing", "Rate limiting & endpoint protection", "Auth & password-storage reviews", "Link, SEO & accessibility validation"]
     },
     {
@@ -482,11 +459,25 @@ window.SITE_DATA = {
       exploring: ["Google Gemini API", "AI agent architecture", "Lead qualification", "Vendor matching"]
     },
     {
+      title: "AI-Assisted Development & Tools",
+      icon: "assist",
+      summary: "AI tools used day to day for coding, debugging, documentation and rapid prototyping.",
+      core: ["Claude", "Cursor", "ChatGPT", "AI-assisted code generation", "Debugging & refactoring", "Technical documentation"],
+      applied: ["Google Gemini", "Google AI Studio", "Lovable", "LLM integration & prototyping", "Rapid application prototyping"]
+    },
+    {
+      title: "Website Performance & Optimization",
+      icon: "perf",
+      summary: "Faster page loads through caching, lean assets and efficient queries.",
+      core: ["Page speed optimization", "Core Web Vitals (LCP, CLS, INP)", "Image optimization & lazy loading", "Browser, page & object caching"],
+      applied: ["CSS / JS minification & deferred loading", "CDN asset delivery (Cloudflare)", "WordPress performance tuning", "Database query optimization", "Lighthouse & PageSpeed Insights audits"]
+    },
+    {
       title: "Technical SEO",
       icon: "seo",
       summary: "Indexability, structured data and crawl health on large WordPress sites.",
       core: ["Google Search Console", "Schema.org / JSON-LD", "Canonical management", "XML sitemaps", "Technical SEO auditing"],
-      applied: ["Crawl optimization", "Indexing diagnostics", "Core Web Vitals"]
+      applied: ["Crawl optimization", "Indexing diagnostics"]
     }
   ],
 
@@ -518,6 +509,10 @@ window.SITE_DATA = {
   ],
 
   wpProjects: [
+    { name: "Amboseli Trust for Elephants", url: "https://www.elephanttrust.org/" },
+    { name: "ProFlow", url: "https://proflow.se/" },
+    { name: "Packageman", url: "https://packageman.com/" },
+    { name: "Broga Brothers", url: "https://brogabrothers.com/" },
     { name: "Skin Laser & Surgery", url: "https://www.schweigerderm.com/" },
     { name: "Bernstein Medical", url: "https://www.bernsteinmedical.com/" },
     { name: "Porter & York", url: "https://porterandyork.com/" },
@@ -526,22 +521,27 @@ window.SITE_DATA = {
     { name: "Good Batch", url: "https://thegoodbatch.com/" },
     { name: "Cannabis Certified", url: "https://www.cannabiscertified.org/" },
     { name: "Cannabis Training Institute", url: "https://cannabistraininginstitute.com/" },
+    { name: "Rolustech", url: "https://www.rolustech.com/" },
     { name: "iMusic Academy", url: "https://imusicacademy.com/" },
     { name: "Insight Eye Clinic", url: "https://insighteye.com.au/" },
     { name: "Mind Scholar", url: "https://mindscholar.com.au/" },
     { name: "Brian Francis DMD", url: "https://www.brianfrancisdmd.com/" },
+    { name: "Cohere", url: "https://cohere.live/" },
     { name: "American Bancshares Mortgage", url: "https://myabsm.com/" },
     { name: "Linda G. Williams Consulting", url: "https://www.lwilliamsconsulting.com/" },
     { name: "Pinnacle Claim Services", url: "https://www.pinnacleclaimservices.com/" },
     { name: "Windsor Marketplace", url: "https://marketplace.windsorlifesettlements.com/" },
+    { name: "RT Dynamic", url: "https://www.rtdynamic.com/" },
     { name: "Elysee Homes", url: "https://elyseehomes.com/" },
     { name: "Kanthan Realty", url: "https://www.kanthanrealty.com/" },
     { name: "Abio Properties", url: "https://abioproperties.com/" },
     { name: "Milestone Gem", url: "https://milestonegem.com/" },
+    { name: "ANA UMA", url: "https://anaumastore.com/" },
     { name: "Orchid Nest", url: "https://www.orchidnest.com/" },
     { name: "Little Posy", url: "https://www.littleposy.com.au/" },
     { name: "Aqua View Fencing", url: "https://www.aquaviewfencing.com/" },
     { name: "Dunning's Fuel", url: "https://www.dunningsfuel.com.au/" },
+    { name: "RT Labs", url: "https://www.rtlabs.co.uk/" },
     { name: "United Service Dog", url: "https://www.unitedservicedog.com/" },
     { name: "Trishia Grace", url: "https://trishiagrace.com/" },
     { name: "L'opportunità Italiana", url: "https://lopportunitaitaliana.com/" },

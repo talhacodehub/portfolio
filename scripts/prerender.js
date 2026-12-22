@@ -249,6 +249,8 @@ var XP_ICONS = {
   delivery: '<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><path d="M6 7v10M18 11c0 4-5.5 4.5-10.4 6.6"/><circle class="xa" cx="18" cy="9" r="2"/>',
   testing: '<path d="M12 3l7.5 3v5.5c0 4.5-3.2 8-7.5 9.5-4.3-1.5-7.5-5-7.5-9.5V6z"/><path class="xa" d="M8.5 12l2.5 2.5 4.5-5"/>',
   ai: '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2.5v3.5M15 2.5v3.5M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/><path class="xa" d="M12 9l.9 2.1L15 12l-2.1.9L12 15l-.9-2.1L9 12l2.1-.9z"/>',
+  assist: '<path d="M4.5 4.5l6.2 15 2.3-6.2 6.2-2.3z"/><path d="M13 13l5.5 5.5"/><path class="xa" d="M18.5 2.5v4M16.5 4.5h4"/><path class="xa xa-d2" d="M21 9.5v2M20 10.5h2"/>',
+  perf: '<path d="M3.5 17a8.5 8.5 0 1 1 17 0"/><path d="M6 17h-.5M18.5 17H18M12 8.5V9"/><path class="xa" d="M12 17l4-5"/><circle class="xa xa-fill" cx="12" cy="17" r="1.2"/>',
   seo: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/><path class="xa" d="M7.5 12.5l2-2.5 1.8 1.6 2.2-3"/>'
 };
 

@@ -1301,7 +1301,14 @@
 
     /* Hero card: achievement cards under the contact list */
     .hero-ach { margin-top: 0.85rem; grid-template-columns: 1fr 1fr; }
-    @media (max-width: 360px) { .hero-ach { grid-template-columns: 1fr; } }
+    /* Keep the two cards side by side on every phone width */
+    @media (max-width: 480px) {
+      .hero-ach { gap: 0.5rem; }
+      .hero-ach .ach-card { padding: 0.7rem 0.75rem; }
+      .hero-ach .ach-value { font-size: 1.45rem; }
+      .hero-ach .ach-label { font-size: 0.82rem; }
+      .hero-ach .ach-detail { font-size: 0.76rem; }
+    }
 
     /* ---------- Hero specializations ---------- */
     .role-line { margin-bottom: 0.9rem; }
