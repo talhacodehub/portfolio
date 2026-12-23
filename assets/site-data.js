@@ -384,14 +384,14 @@ window.SITE_DATA = {
       icon: "backend",
       summary: "Application logic, APIs and access control for business systems.",
       core: ["PHP 8", "Laravel", "REST API design", "Authentication & authorization", "Role-based access control", "Backend architecture"],
-      applied: ["Slim Framework", "Node.js", "OAuth 2.0", "JWT", "Webhooks / inbound endpoints", "Queue workers"]
+      applied: ["Slim Framework", "Node.js", "OAuth 2.0", "JWT", "Webhooks / inbound endpoints", "Queue workers & processing", "Microservices"]
     },
     {
       title: "Frontend Engineering",
       icon: "frontend",
       summary: "Component-based, responsive interfaces connected to APIs.",
       core: ["JavaScript (ES6+)", "HTML5", "CSS3", "React.js", "Angular", "jQuery", "Bootstrap", "Responsive UI"],
-      applied: ["TypeScript", "Next.js", "TanStack", "Tailwind CSS"]
+      applied: ["TypeScript", "Next.js", "TanStack", "Tailwind CSS", "Sass", "LESS", "Cross-browser compatibility"]
     },
     {
       title: "Database Engineering",
@@ -426,7 +426,7 @@ window.SITE_DATA = {
       icon: "delivery",
       summary: "Source control, CI/CD pipelines and safe production releases.",
       core: ["Git", "GitHub", "Debugging & production troubleshooting", "Deployment verification"],
-      applied: ["GitLab CI/CD", "Bun", "Wrangler CLI", "Environment configuration", "WAMP"]
+      applied: ["GitLab CI/CD", "Bun", "Wrangler CLI", "Environment configuration", "WAMP", "Bitbucket", "Jira", "Trello"]
     },
     {
       title: "Testing, Security & Quality",
