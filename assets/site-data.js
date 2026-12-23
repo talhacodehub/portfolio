@@ -369,7 +369,7 @@ window.SITE_DATA = {
   ],
 
   education: [
-    { years: "2013 – 2017", degree: "BSCS", school: "Virtual University of Pakistan" }
+    { years: "2021", degree: "BSCS", school: "Virtual University of Pakistan" }
   ],
 
   /*
