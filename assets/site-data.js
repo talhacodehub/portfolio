@@ -15,7 +15,7 @@ window.SITE_DATA = {
   profile: {
     name: "Talha Khalid",
     initials: "TK",
-    title: "Principal Full-Stack Software Engineer",
+    title: "Senior / Principal Full-Stack Software Engineer",
     location: "Lahore, Pakistan · Open to remote / on-site",
     email: "amtalhasheikh@gmail.com",
     linkedin: "https://www.linkedin.com/in/talha-shykh/",
@@ -27,9 +27,8 @@ window.SITE_DATA = {
 
   /* Professional summary — rendered in full in the Profile section. */
   summary: [
-    "Principal Full-Stack Software Engineer with 8+ years of experience designing, developing and deploying enterprise web applications, business systems and integrations. Strong expertise in PHP, Laravel, React.js, Angular, WordPress, Shopify and relational database design.",
-    "Experienced in ERP development, CRM integrations, API architecture, cloud infrastructure and CI/CD automation. Recent work includes a production Zoho CRM to WordPress synchronization plugin, role-based workflows and ZKTeco biometric attendance in a Laravel ERP, WooCommerce-to-CRM integrations, and Cloudflare Workers deployments through GitLab CI/CD.",
-    "Hands-on experience integrating AI and LLM capabilities into business workflows, alongside technical SEO, web performance and long-term maintenance of production systems."
+    "Principal Full-Stack Software Engineer with 8+ years of experience designing, building and running business applications in PHP, Laravel, React.js and TypeScript. Leads architecture and delivery of CRM and ERP integrations (Zoho CRM, SugarCRM, SuiteCRM), Laravel ERP modules, custom WordPress and WooCommerce plugins, and serverless application hosting on Cloudflare Workers and R2 with automated GitLab CI/CD release pipelines.",
+    "Integrates LLM APIs (OpenAI, Google Gemini) for structured data extraction and classification in business workflows. 100+ WordPress sites delivered for international clients."
   ],
 
   /* Hero specializations. tier: core | supporting | emerging (sets the colour); showTier: false hides the level label */
@@ -344,12 +343,11 @@ window.SITE_DATA = {
       roles: [{ title: "Principal Software Engineer", dates: "Oct 2021 – Present" }],
       description: "Technical leadership and hands-on full-stack delivery across enterprise WordPress, CRM integrations, Laravel and React.js applications, cloud infrastructure and deployment automation.",
       highlights: [
-        "Lead software architecture, technical strategy, engineering decisions and development standards, mentoring engineers and overseeing the delivery of scalable business applications.",
-        "Architected and maintain a production WordPress plugin that syncs Zoho CRM accounts, notes, deals, attachments and photos into a vendor directory (one-way, OAuth 2.0), with hierarchical State/City taxonomy mapping. Also built a City/State mapping dashboard for origin tracking, conflict review and controlled duplicate cleanup.",
-        "Migrated a React.js / TanStack application to Cloudflare Workers with R2 media storage and Turnstile-protected forms, and stabilized its GitLab CI/CD pipeline (Bun, Wrangler) for staging and production releases, gated by Playwright end-to-end tests.",
-        "Develop backend services and REST APIs in PHP, Laravel and Slim, and frontends in React.js, Next.js and TypeScript.",
-        "Resolve technical SEO and performance issues on enterprise WordPress sites, and fix legacy PHP compatibility problems during version upgrades, validating changes on staging first.",
-        "Design LLM-based business workflows, including AI lead intake and vendor matching connected to Zoho CRM."
+        "Lead architecture and technical decisions on full-stack projects across WordPress, Laravel and React.js, setting development standards and mentoring engineers.",
+        "Eliminated manual vendor data entry for a public vendor directory by architecting a production WordPress plugin that syncs Zoho CRM accounts, notes, deals, attachments and photos one way over OAuth 2.0, mapping multi-value city fields into hierarchical State/City taxonomies with guarded duplicate cleanup.",
+        "Restored automated releases for the RT Labs web platform by migrating its React.js and TypeScript (TanStack) application to Cloudflare Workers and R2, and repairing GitLab CI/CD (Wrangler authentication, Bun builds) into separate staging and production pipelines gated by Playwright end-to-end tests.",
+        "Improved indexability of enterprise WordPress sites by diagnosing canonical, sitemap and structured-data defects from Search Console data and HTTP checks and fixing the responsible templates and plugins.",
+        "Upgraded legacy PHP and WordPress codebases to current PHP versions by fixing deprecated APIs and runtime errors and validating every change on staging before release."
       ],
       stack: ["PHP", "Laravel", "WordPress", "Zoho CRM API", "React.js", "TypeScript", "Cloudflare Workers", "GitLab CI/CD"]
     },
@@ -358,11 +356,10 @@ window.SITE_DATA = {
       dates: "Apr 2018 – Sep 2021",
       location: "Lahore, Pakistan",
       roles: [{ title: "PHP Web Developer", dates: "Apr 2018 – Sep 2021" }],
-      description: "Delivered WordPress and PHP websites for international clients, handling projects from requirements to release on both the frontend and the backend.",
+      description: "Delivered WordPress and PHP websites and WooCommerce stores for international clients, owning frontend and backend work from requirements to release.",
       highlights: [
-        "Converted PSD, Figma and Adobe XD designs into responsive, production-ready WordPress themes.",
-        "Built custom plugins and WooCommerce customizations using hooks and filters.",
-        "Developed custom APIs and third-party integrations, including Google Maps, and Angular dashboards."
+        "Built custom WordPress themes from PSD, Figma and Adobe XD designs, custom plugins, and WooCommerce extensions using hooks and filters.",
+        "Developed custom APIs, third-party integrations including Google Maps, and Angular dashboards."
       ],
       stack: ["WordPress", "PHP", "WooCommerce", "JavaScript", "jQuery", "MySQL", "Angular"]
     }
@@ -419,7 +416,7 @@ window.SITE_DATA = {
       icon: "cloud",
       summary: "Hosting, serverless compute, object storage and bot protection.",
       core: ["Apache hosting", "Staging & production environments"],
-      applied: ["Cloudflare Workers (serverless runtime)", "Cloudflare R2 (object storage & media)", "Cloudflare Turnstile (bot protection)", "AWS", "Hostinger"]
+      applied: ["Docker & containerization", "Cloudflare Workers (serverless runtime)", "Cloudflare R2 (object storage & media)", "Cloudflare Turnstile (bot protection)", "AWS", "Hostinger"]
     },
     {
       title: "Development & Delivery",
