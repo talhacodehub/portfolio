@@ -43,7 +43,7 @@ window.SITE_DATA = {
 
   /* Verified engineering achievements. Keep each claim traceable to a project below. */
   achievements: [
-    { value: "8+", label: "Years of professional engineering", detail: "PHP, Laravel, WordPress and JavaScript development since 2017, first at Dezinic and now at Rolustech." },
+    { value: "8+", label: "Years of professional engineering", detail: "PHP, Laravel, WordPress and JavaScript development since 2018, first at Dezinic and now at Rolustech." },
     { value: "100+", label: "WordPress projects delivered", detail: "Custom themes, plugins and WooCommerce stores. 40 of the live sites are listed below." },
   ],
 
@@ -355,9 +355,9 @@ window.SITE_DATA = {
     },
     {
       company: "Dezinic",
-      dates: "Apr 2017 – Sep 2021",
+      dates: "Apr 2018 – Sep 2021",
       location: "Lahore, Pakistan",
-      roles: [{ title: "PHP Web Developer", dates: "Apr 2017 – Sep 2021" }],
+      roles: [{ title: "PHP Web Developer", dates: "Apr 2018 – Sep 2021" }],
       description: "Delivered WordPress and PHP websites for international clients, handling projects from requirements to release on both the frontend and the backend.",
       highlights: [
         "Converted PSD, Figma and Adobe XD designs into responsive, production-ready WordPress themes.",
